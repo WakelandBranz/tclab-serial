@@ -4,3 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+serialport = "4.10.1"
+thiserror = "2"
+log = "0.4"
+
+[dev-dependencies]
+rerun = { version = "0.47", default-features = false, features = ["sdk"] }
+ctrlc = "3"
+env_logger = "0.11"
